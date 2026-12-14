@@ -6,7 +6,7 @@
 A Mac app for watching and steering the sessions you already run.</p>
 
 <p align="center">
-<a href="https://github.com/dotdotdashh/switchboard-releases/releases/latest"><b>Download for Mac</b></a>
+<a href="https://github.com/7frxa/switchboard-releases/releases/latest"><b>Download for Mac</b></a>
  · <a href="https://sevenex.dev/switchboard/">sevenex.dev/switchboard</a>
 </p>
 
@@ -82,7 +82,7 @@ Needs a Mac with Apple silicon, and [Claude Code](https://claude.com/claude-code
 `git` installed. `tmux` and `gh` are optional (crews and pull requests use them).
 
 1. Download `Switchboard_<version>_darwin-aarch64.app.tar.gz` from the
-   [latest release](https://github.com/dotdotdashh/switchboard-releases/releases/latest)
+   [latest release](https://github.com/7frxa/switchboard-releases/releases/latest)
    and open it. Move `Switchboard.app` to Applications.
 2. Open it. The app is not yet notarised by Apple, so macOS will refuse the first time:
    go to System Settings → Privacy & Security and choose **Open Anyway**.
